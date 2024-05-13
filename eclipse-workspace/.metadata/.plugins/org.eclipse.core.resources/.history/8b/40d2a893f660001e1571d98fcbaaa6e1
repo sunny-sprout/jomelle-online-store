@@ -1,0 +1,14 @@
+package subOop;
+
+public class ReviewOOP {
+
+	public static void main (String[]args) {
+		
+		int i = 0;
+		for (int count = 0; count < 5; count++) {
+		    System.out.println(count);
+		}
+		}
+		}
+
+	

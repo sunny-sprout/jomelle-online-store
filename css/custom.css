@@ -1,0 +1,389 @@
+/* your styles go here */
+.container {
+    /* Your container styles */
+}
+
+.bottom-align {
+    /* Apply styles only to images with class "bottom-align" */
+    align-self: end; /* For flexbox */
+    position: absolute; /* For positioning */
+    bottom: 0; /* For positioning */
+    vertical-align: bottom; /* For inline-block */
+}
+.footer-link
+.info {
+    color: rgb(255, 192, 0);
+}
+
+.social-icon {
+    width: 30px; /* Adjust size as needed */
+    height: 30px; /* Adjust size as needed */
+    margin-top: 10px; /* Adjust margin as needed */
+}
+
+.header {
+    background-color: #5DADE2;
+}
+
+
+.hero {
+    background-size: cover;
+    background-position: center;
+}
+
+/*
+Theme Name: SuperClean Cleaning Services
+Theme URI: https://templatesjungle.com/
+Author: TemplatesJungle
+Author URI: https://templatesjungle.com/
+Description: SuperClean is specially designed product packaged for cleaning services by TemplatesJungle.
+Version: 1.1
+*/
+
+/*--------------------------------------------------------------
+This is main CSS file that contains custom style rules used in this template
+--------------------------------------------------------------*/
+
+/*------------------------------------*\
+    Table of contents
+\*------------------------------------*/
+
+/*------------------------------------------------
+
+CSS STRUCTURE:
+
+1. VARIABLES
+
+2. GENERAL TYPOGRAPHY
+  2.1 General Styles
+  2.2 Background Color
+  2.3 Section
+    - Section Paddings
+    - Section Margins
+    - Section Title
+    - Content width
+  2.4 Buttons
+    - Primary Buttons
+    - Outline Buttons
+
+3. CONTENT ELEMENTS
+  - Dropdown
+  - Form
+  - Svg Color
+
+4. SITE STRUCTURE
+  4.1 Header
+  4.2 Slider Section
+  4.3 Our Services
+  4.4 Quote Section
+  4.5 Testimonial Section
+  4.6 Faqs Section
+  4.7 Pagination
+    
+/*--------------------------------------------------------------
+/** 1. VARIABLES
+--------------------------------------------------------------*/
+:root {
+    --accent-color: #14ADEF;
+    --black-color: #2C2E2F;
+    --light-black-color: #343536;
+    --dark-color: #666A6C;
+    --primary-color: #EE8E1E;
+    --primary-color-200: #E8F0F1;
+    --primary-color-400: #c4e9ed;
+    --gray-color: #777F81;
+  
+    --bs-dark-rgb: 88,90,91;
+  
+    --bs-gray-100: #F6F6F6;
+    --bs-gray-300: #DCDCDC;
+    --bs-primary-text-emphasis: var(--primary-color);
+  
+    --bs-light-rgb: rgba(255, 255, 255, 1);
+    --bs-primary-rgb: rgb(238, 142, 30, 1);
+    --light-color: #fdfdfd;
+    --swiper-theme-color: #111 !important;
+    --cadet-blue-color: #9AB4B7;
+  }
+  
+  
+  /*----------------------------------------------*/
+  /* 2 GENERAL TYPOGRAPHY
+  /*----------------------------------------------*/
+  
+  /* 2.1 General Styles
+  /*----------------------------------------------*/
+  *,
+  *::before,
+  *::after {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+  }
+  
+  html {
+    box-sizing: border-box;
+  }
+
+  
+  p {
+    color: var(--dark-color);
+  }
+  
+  a {
+    color: inherit;
+    text-decoration: none;
+    transition: 0.3s ease-in-out;
+  }
+  a:hover {
+    color: var(--primary-color);
+  }
+  
+  .text-light{
+    color: var(--light-color) !important;
+  }
+  .text-primary{
+    color: var(--primary-color) !important;
+  }
+  .text-black{
+    color: var(--black-color) !important;
+  }
+  
+  /* 2.2 Background Color
+  /*----------------------------------------------*/
+  .bg-light {
+    background-color: var(--light-color) !important;
+  }
+  .bg-primary {
+    background-color: var(--primary-color) !important;
+  }
+  .bg-gray{
+    background-color: var(--bs-gray-100) !important;
+  }
+  .bg-accent-gradient{
+    background: linear-gradient(90deg, #18A7E4 0%, #1BADEC 0.01%, #0A9CDB 100%);
+  }
+  .bg-primary-200 {
+    background-color: var(--primary-color-200) !important;
+  }
+  .bg-primary-dim {
+    background-color: var(--bs-primary-rgb) !important;
+  }
+  
+  /*--------------------------------------------------------------
+  /** 2.3 Section
+  --------------------------------------------------------------*/
+  /* - Section Padding
+  --------------------------------------------------------------*/
+  .padding-small {
+    padding-top: 3em;
+    padding-bottom: 3em;
+  }
+  .padding-medium {
+    padding-top: 10em;
+    padding-bottom: 10em;
+  }
+  .padding-large {
+    padding-top: 12em;
+    padding-bottom: 12em;
+  }
+  
+  /* - Section Margin
+  --------------------------------------------------------------*/
+  .margin-small {
+    margin-top: 8.125em;
+    margin-bottom: 8.125em;
+  }
+  .margin-medium {
+    margin-top: 10em;
+    margin-bottom: 10em;
+  }
+  .margin-large {
+    margin-top: 12em;
+    margin-bottom: 12em;
+  }
+  
+  
+  /* - Section Title
+  --------------------------------------------------------------*/
+
+  @media only screen and (max-width: 999px) {
+    h1{
+      font-size: 3rem;
+    }
+    h2{
+      font-size: 2.95rem;
+    }
+    h3{
+      font-size: 2.3rem;
+    }
+    h4{
+      font-size: 1.25rem;
+    }
+    h5{
+      font-size: 1.20rem;
+    }
+  }
+  @media only screen and (max-width: 500px) {
+    h1{
+      font-size: 2.6rem;
+    }
+    h2{
+      font-size: 2rem;
+    }
+    h3{
+      font-size: 1.9rem;
+    }
+  }
+  
+  .fs-4{
+    font-size: 1.188rem !important;
+    line-height: 164%;
+  }
+  
+  /* Section Title */
+  .section-title p{
+    color: var(--primary-color);
+  }
+  
+  /* - Content width
+  --------------------------------------------------------------*/
+  .container-md {
+    max-width: 1465px;
+  }
+  
+  .container-lg {
+    max-width: 1750px;
+  }
+  
+  /* Animation */
+  @media (min-width: 200px) {
+    .animate {
+      animation-duration: 0.3s;
+      -webkit-animation-duration: 0.3s;
+      animation-fill-mode: both;
+      -webkit-animation-fill-mode: both;
+    }
+  }
+  
+  /* Animate Slide */
+  @keyframes slide {
+    0% {
+      transform: translateY(1rem);
+      opacity: 0;
+    }
+    100% {
+      transform: translateY(0rem);
+      opacity: 1;
+    }
+    0% {
+      transform: translateY(1rem);
+      opacity: 0;
+    }
+  }
+  
+  @-webkit-keyframes slide {
+    0% {
+      -webkit-transform: transform;
+      -webkit-opacity: 0;
+    }
+    100% {
+      -webkit-transform: translateY(0);
+      -webkit-opacity: 1;
+    }
+    0% {
+      -webkit-transform: translateY(1rem);
+      -webkit-opacity: 0;
+    }
+  }
+  
+  .slide {
+    -webkit-animation-name: slide;
+    animation-name: slide;
+  }
+  
+  /*--------------------------------------------------------------
+  /** 2.4 Buttons
+  --------------------------------------------------------------*/
+
+  /* Cart */
+  .py-5.bg-light {
+    background-color: #123b73 !important;
+    color: white !important;
+  }
+
+.breadcrumb {
+    background-color: #123b73 !important;
+  }
+
+  .breadcrumb-item a {
+    color: white !important;
+  }
+
+.table thead.bg-light {
+    background-color: #123b73 !important;
+    color: white !important;
+  }
+
+div.bg-light {
+    background-color: #123b73 !important;
+    color: white !important;
+  }
+
+  .bg-light a {
+    color: white !important;
+  }
+
+.card.bg-light {
+    background-color: #ffa030 !important;
+    color: white !important;
+  }
+
+.btn-outline-dark {
+    border-color: white !important;
+  }
+
+.py-2.px-4.bg-dark.text-white.mb-3 {
+  background-color: #ffa030 !important;
+}
+
+.col-lg-3 {
+  position: relative;
+}
+
+ /* user acc */
+.circle-frame {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-color: #fff;
+  position: absolute;
+  top: -10px;
+  left: calc(50% - 50px);
+  border: 2px solid #ccc;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.circle-frame:hover .edit-text {
+  display: block;
+}
+
+.edit-text {
+  display: none;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 14px;
+}
+
+#profile-picture {
+  background-image: url('default-profile-picture.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.py-2 {
+  margin-top: 60px;
+}

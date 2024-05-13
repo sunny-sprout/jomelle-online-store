@@ -1,0 +1,10 @@
+package proj1;
+
+public class ActivityAcademic {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}
